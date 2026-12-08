@@ -52,6 +52,9 @@ Turning the lens inward. These tools help you examine your own behavior and rela
 - [Breakup Recovery Quiz](https://tarostarot.com/breakup-recovery-quiz) - Evaluates where you are in the breakup recovery process and what stage of healing you might be navigating.
 - [Shadow Work Quiz](https://tarostarot.com/shadow-work-quiz) - Surfaces the unconscious patterns and repressed aspects of yourself that may be sabotaging your relationships without you realizing it.
 
+- [The Personality Report](https://thepersonalityreport.com/) - Free Big Five and Enneagram personality tests with instant on-screen scores and no signup or email required.
+- [Attachagram](https://attachagram.com/) - Free conversation question decks for couples to spark honest relationship discussions in the browser, with no login or app.
+
 ## Trauma & Stress Response
 
 Understanding how past experiences and accumulated stress shape the way you show up in relationships.
