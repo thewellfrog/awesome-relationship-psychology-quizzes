@@ -122,7 +122,6 @@ Articles and essays exploring relationship psychology from personal and practica
 - [I Stopped Trying to Fix My Sensitivity and Started Learning to Use It — Everything Changed](https://medium.com/@dicktracey909/i-stopped-trying-to-fix-my-sensitivity-and-started-learning-to-use-it-everything-changed-4721c0170d04) - On reframing high sensitivity and trauma responses as tools rather than defects.
 - [The 3am Google Search That Changed My Relationship](https://medium.com/@dicktracey909/the-3am-google-search-that-changed-my-relationship-b800ff8c6d68) - A personal story about a late-night search for relationship clarity that led somewhere unexpected.
 - [My Therapist Would Hate This, But It Worked](https://medium.com/@dicktracey909/my-therapist-would-hate-this-but-it-worked-21007783ca59) - An honest account of using unconventional tools alongside therapy for personal breakthroughs.
-- [The Best Free Spiritual Tools Online in 2026](https://spirit-tech.hashnode.dev/the-best-free-spiritual-tools-online-in-2026-a-developers-curated-list) - A developer's curated collection of free spiritual and self-awareness tools, including quizzes, calculators, and guided experiences.
 - [Girlstrology Relationship Astrology Guides & Synastry Tool](https://girlstrology.com/synastry) - Relationship astrology guides for personal reflection and entertainment, not clinical psychology, covering synastry aspects and love placements. The free [synastry chart calculator](https://girlstrology.com/synastry-chart-calculator) works without a partner's birth time.
 
 ---
